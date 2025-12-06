@@ -1,0 +1,27 @@
+clustering:
+  kmeans:
+    n_clusters: 2
+    n_init: 10
+    random_state: 42
+  dbscan:
+    eps: 0.6
+    min_samples: 5
+
+classification:
+  random_forest:
+    n_estimators: 300
+    max_depth: null
+    random_state: 42
+  linear_svm:
+    C: 1.0
+    kernel: linear
+    probability: true
+    random_state: 42
+
+io:
+  raw_csv: data/raw/voice_features.csv
+  processed_dir: data/processed
+  scaler_path: artifacts/scaler.pkl
+  classifier_path: artifacts/classifier.pkl
+  clusterer_path: artifacts/clusterer.pkl
+  feature_order_path: artifacts/feature_order.json
